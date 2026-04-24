@@ -1,0 +1,36 @@
+<svg width="315" height="500" xmlns="http://www.w3.org/2000/svg" version="1.1" xml:space="preserve">
+ <g>
+  <title>Layer 1</title>
+  <g transform="rotate(90 157.5 250)" id="svg_7">
+   <rect id="svg_5" height="315" width="464" y="92.5" x="-74.5" fill="#bfbdbd"/>
+   <rect id="svg_6" height="279" width="500" y="110.5" x="-92.5" fill="#bfbdbd"/>
+   <ellipse ry="18" rx="18" id="svg_4" cy="389.5" cx="389.5" fill="#bfbdbd"/>
+   <ellipse ry="18" rx="18" id="svg_1" cy="389.5" cx="-74.5" fill="#bfbdbd"/>
+   <ellipse ry="18" rx="18" id="svg_3" cy="110.5" cx="389.5" fill="#bfbdbd"/>
+   <ellipse ry="18" rx="18" id="svg_2" cy="110.5" cx="-74.5" fill="#bfbdbd"/>
+  </g>
+  <g id="svg_25" transform="rotate(89.6 185.327 80.9861)" stroke="null">
+   <path class="st8" d="m210.47246,105.12361l-50.55011,-0.46954c-4.14456,-0.03851 -7.44476,-3.61298 -7.4086,-8.02429l0.26208,-31.96448c0.03616,-4.41138 3.39444,-7.92407 7.539,-7.88556l50.55014,0.46954c4.14456,0.03851 7.44476,3.61298 7.4086,8.02435l-0.26208,31.96448c-0.1041,4.41071 -3.46237,7.92346 -7.53903,7.8855z" fill="#E5CD65" id="svg_15" stroke="null"/>
+   <g id="svg_16" transform="matrix(0.679437 0.00631108 -0.00592936 0.723178 134.262 133.664)" stroke="null">
+    <path class="st9" d="m86.91411,-90.44074c0,-7.19995 -5.89999,-13.09991 -13.10001,-13.09991s-13.10002,5.89996 -13.10002,13.09991l0,33.90006c0,7.19995 5.90002,13.09998 13.10002,13.09998s13.10001,-5.90002 13.10001,-13.09998l0,-33.90006z" fill="#F7E277" id="svg_17" stroke="null"/>
+    <rect x="92.91404" y="-81.24063" class="st9" width="29.8" height="15.6" fill="#F7E277" id="svg_18" stroke="null"/>
+    <path class="st9" d="m92.91411,-90.44074l0,3.09998l29.79999,0l0,-6.39996c0,-7.09998 -5.69998,-12.79992 -12.79999,-12.79992l-25.89999,0c5.30002,3.40002 8.89999,9.29998 8.89999,16.09991z" fill="#F7E277" id="svg_19" stroke="null"/>
+    <path class="st9" d="m54.71413,-90.44074c0,-6.79993 3.60001,-12.69996 8.89998,-16.09991l-24.39998,0c-7.10002,0 -12.79994,5.69994 -12.79994,12.79992l0,6.39996l28.39993,0l0,-3.09998l-0.10001,0l0.00002,0z" fill="#F7E277" id="svg_20" stroke="null"/>
+    <path class="st9" d="m92.91411,-59.64064l0,3.09996c0,6.80005 -3.60002,12.70003 -8.89999,16.10007l25.89999,0c7.10001,0 12.79999,-5.70001 12.79999,-12.79999l0,-6.40002l-29.79999,0l0,0l0,-0.00002z" fill="#F7E277" id="svg_21" stroke="null"/>
+    <path class="st9" d="m54.71413,-56.54068l0,-3.09998l-28.39995,0l0,6.39996c0,7.10004 5.69997,12.79997 12.79994,12.79997l24.40002,0c-5.20001,-3.39995 -8.80002,-9.29999 -8.80002,-16.09996l0,0z" fill="#F7E277" id="svg_22" stroke="null"/>
+    <rect x="26.41404" y="-81.24063" class="st9" width="28.4" height="15.6" fill="#F7E277" id="svg_23" stroke="null"/>
+   </g>
+  </g>
+  <g transform="rotate(90 51 434.211)" id="svg_37">
+   <ellipse fill="#FBB03B" cx="66.62215" cy="434.21118" id="svg_36" rx="22.5" ry="22.5" stroke="null"/>
+   <ellipse fill="#C1272D" cx="35.37786" cy="434.21118" id="svg_34" rx="22.5" ry="22.5" stroke="null"/>
+  </g>
+  <g transform="rotate(90 123.5 250)" id="svg_8">
+   <rect fill="#cccccc" x="-78.5" y="234.5" width="83" height="31" id="svg_26" stroke="null"/>
+   <rect fill="#cccccc" x="28.17188" y="234.5" width="83" height="30.66667" id="svg_28" stroke="null"/>
+   <rect fill="#cccccc" x="135.5" y="234.5" width="83" height="30.66667" id="svg_29" stroke="null"/>
+   <rect fill="#cccccc" x="242.5" y="234.5" width="83" height="30.66667" id="svg_31" stroke="null"/>
+  </g>
+ </g>
+
+</svg>

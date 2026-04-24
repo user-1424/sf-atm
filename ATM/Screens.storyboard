@@ -1,0 +1,1599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Welcome Screen View Controller-->
+        <scene sceneID="iPu-sd-ys3">
+            <objects>
+                <viewController storyboardIdentifier="WelcomeScreenViewController" id="eUZ-zf-5Rn" customClass="WelcomeScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="QJm-1m-odN">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="25" translatesAutoresizingMaskIntoConstraints="NO" id="KCx-ae-qaN">
+                                <rect key="frame" x="50" y="53.666666666666671" width="230" height="140.66666666666663"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gTa-MR-Zra">
+                                        <rect key="frame" x="0.0" y="0.0" width="230" height="46.333333333333336"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="Грин">
+                                                <attributes>
+                                                    <color key="NSColor" red="0.38431376220000002" green="0.8392156959" blue="0.2470588088" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                    <font key="NSFont" size="37" name="GillSans-UltraBold"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                            <fragment content="Банк">
+                                                <attributes>
+                                                    <color key="NSColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <font key="NSFont" size="37" name="GillSans-UltraBold"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Добро пожаловать!" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ug6-3K-jUv">
+                                        <rect key="frame" x="0.0" y="71.333333333333343" width="230" height="24"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Вставьте Вашу карту" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Syc-q9-bUi">
+                                        <rect key="frame" x="0.0" y="120.33333333333333" width="230" height="20.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="NFt-pf-bDl"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="KCx-ae-qaN" firstAttribute="centerY" secondItem="QJm-1m-odN" secondAttribute="centerY" id="NQQ-NF-eib"/>
+                            <constraint firstItem="KCx-ae-qaN" firstAttribute="centerX" secondItem="QJm-1m-odN" secondAttribute="centerX" id="Rfv-8s-NJI"/>
+                        </constraints>
+                    </view>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <segue destination="zDX-tO-N8k" kind="showDetail" id="U9Q-oE-vm9"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dHD-Tj-gWE" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="13.740458015267174" y="-237.32394366197184"/>
+        </scene>
+        <!--EnterPIN Screen View Controller-->
+        <scene sceneID="Jyd-Uk-7Ta">
+            <objects>
+                <viewController storyboardIdentifier="EnterPINScreenViewController" id="zDX-tO-N8k" customClass="EnterPINScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ZRy-Lc-O7e">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="LSv-fp-yWF">
+                                <rect key="frame" x="98.666666666666686" y="24.666666666666671" width="133" height="198.66666666666663"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="•  •  •  •" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hvj-fh-iv6">
+                                        <rect key="frame" x="31.999999999999986" y="0.0" width="69" height="26.333333333333332"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="69" id="Sbi-dv-N1u"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="8ZY-yC-StA">
+                                        <rect key="frame" x="0.0" y="46.333333333333329" width="133" height="152.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="37R-hC-Hpv">
+                                                <rect key="frame" x="0.0" y="0.0" width="133" height="34.333333333333336"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="p72-ca-sbi">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="1"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="Y45-js-leM"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OVy-FL-XFW">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="2"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="cWX-aU-LbM"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uzk-Lw-iN7">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="3"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="hm1-tM-PiS"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="NIj-X8-fDM">
+                                                <rect key="frame" x="0.0" y="39.333333333333329" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ULE-O0-PtT">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="4"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="Mx6-i9-hXJ"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5gd-RR-J6B">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="5"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="UJq-M3-3db"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="NfJ-9c-ep2">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="6"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="M0U-Ho-JQS"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="TF4-vd-OZi">
+                                                <rect key="frame" x="0.0" y="78.666666666666657" width="133" height="34.333333333333343"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Qv-pM-FHa">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="7"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="gBm-2q-DlT"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9kz-vN-zlM">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="8"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="vXg-wv-HAz"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yoZ-9j-j11">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="9"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="Djw-JD-V9R"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="KI5-jY-nt5">
+                                                <rect key="frame" x="0.0" y="117.99999999999999" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5sc-Gj-i9M">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eb9-5P-cri">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="0"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="zDX-tO-N8k" eventType="touchUpInside" id="Bgb-RR-SW5"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sz7-Fa-Igf">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="⌫"/>
+                                                        <connections>
+                                                            <action selector="deleteDigit" destination="zDX-tO-N8k" eventType="touchUpInside" id="kIh-UC-Syk"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QL2-LG-sD5">
+                                <rect key="frame" x="245" y="10" width="75" height="34.333333333333336"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Выйти"/>
+                                <connections>
+                                    <action selector="exit" destination="zDX-tO-N8k" eventType="touchUpInside" id="Z6v-AI-CSp"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="QzM-HJ-kRE"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LSv-fp-yWF" firstAttribute="centerX" secondItem="ZRy-Lc-O7e" secondAttribute="centerX" id="Oup-hc-G1I"/>
+                            <constraint firstAttribute="trailing" secondItem="QL2-LG-sD5" secondAttribute="trailing" constant="10" id="VlD-Ib-xgP"/>
+                            <constraint firstItem="QL2-LG-sD5" firstAttribute="top" secondItem="ZRy-Lc-O7e" secondAttribute="top" constant="10" id="dTO-YG-o2e"/>
+                            <constraint firstItem="LSv-fp-yWF" firstAttribute="centerY" secondItem="ZRy-Lc-O7e" secondAttribute="centerY" id="fNq-aU-ssg"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="FJy-LS-MRK"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="deleteButton" destination="sz7-Fa-Igf" id="2iu-By-jr7"/>
+                        <outlet property="pinLabel" destination="hvj-fh-iv6" id="E05-t8-Af7"/>
+                        <segue destination="Y6W-OH-hqX" kind="showDetail" id="t0V-Il-pr0"/>
+                        <segue destination="hi0-B9-vUB" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="CcR-cU-Yie"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1cL-Jx-0CQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="649" y="-237"/>
+        </scene>
+        <!--WrongPIN Screen View Controller-->
+        <scene sceneID="sfW-Fd-zYA">
+            <objects>
+                <viewController storyboardIdentifier="WrongPINScreenViewController" id="hi0-B9-vUB" customClass="WrongPINScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="AfF-Hf-PES">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sW0-7H-e6y">
+                                <rect key="frame" x="119" y="189" width="92" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Понятно"/>
+                                <connections>
+                                    <action selector="exit" destination="hi0-B9-vUB" eventType="touchUpInside" id="Jag-Qr-636"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ivF-gP-dgI">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Неверный PIN-код" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hUb-ui-D9a">
+                                <rect key="frame" x="20" y="84.333333333333329" width="290" height="20.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="GNZ-PS-2tn"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="sW0-7H-e6y" secondAttribute="bottom" constant="24" id="2gB-6F-U9U"/>
+                            <constraint firstItem="hUb-ui-D9a" firstAttribute="centerY" secondItem="ivF-gP-dgI" secondAttribute="centerY" id="50G-ur-PEA"/>
+                            <constraint firstItem="hUb-ui-D9a" firstAttribute="centerX" secondItem="AfF-Hf-PES" secondAttribute="centerX" id="Bei-yz-VcT"/>
+                            <constraint firstItem="ivF-gP-dgI" firstAttribute="trailing" secondItem="GNZ-PS-2tn" secondAttribute="trailing" id="Kws-HT-h0m"/>
+                            <constraint firstItem="sW0-7H-e6y" firstAttribute="top" secondItem="ivF-gP-dgI" secondAttribute="bottom" id="SH4-2h-EBq"/>
+                            <constraint firstItem="ivF-gP-dgI" firstAttribute="top" secondItem="AfF-Hf-PES" secondAttribute="top" id="XB5-np-4Ea"/>
+                            <constraint firstItem="sW0-7H-e6y" firstAttribute="centerX" secondItem="AfF-Hf-PES" secondAttribute="centerX" id="i8j-Oz-30m"/>
+                            <constraint firstItem="ivF-gP-dgI" firstAttribute="leading" secondItem="GNZ-PS-2tn" secondAttribute="leading" id="mCs-ug-WeU"/>
+                            <constraint firstItem="hUb-ui-D9a" firstAttribute="leading" secondItem="AfF-Hf-PES" secondAttribute="leading" constant="20" id="neH-OS-dnr"/>
+                        </constraints>
+                    </view>
+                    <size key="freeformSize" width="330" height="248"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nCP-Po-30Y" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="649" y="64"/>
+        </scene>
+        <!--Main Screen View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="MainScreenViewController" id="Y6W-OH-hqX" customClass="MainScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="8gT-Pr-5tP">
+                                <rect key="frame" x="76.333333333333329" y="18.333333333333329" width="177.66666666666669" height="211.66666666666669"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="krT-zb-DBi">
+                                        <rect key="frame" x="0.0" y="0.0" width="177.66666666666666" height="34.333333333333336"/>
+                                        <color key="tintColor" name="AccentColor"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Баланс и операции"/>
+                                        <connections>
+                                            <action selector="balanceAndHistory" destination="Y6W-OH-hqX" eventType="touchUpInside" id="Fqj-Gz-mGp"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7fI-jC-jR3">
+                                        <rect key="frame" x="0.0" y="44.333333333333329" width="177.66666666666666" height="34.333333333333329"/>
+                                        <color key="tintColor" name="AccentColor"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Снять наличные"/>
+                                        <connections>
+                                            <action selector="withdrawal" destination="Y6W-OH-hqX" eventType="touchUpInside" id="0fA-rf-taH"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eYO-ov-5Ht">
+                                        <rect key="frame" x="0.0" y="88.666666666666671" width="177.66666666666666" height="34.333333333333329"/>
+                                        <color key="tintColor" name="AccentColor"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Внести наличные"/>
+                                        <connections>
+                                            <action selector="deposit" destination="Y6W-OH-hqX" eventType="touchUpInside" id="bek-6M-XzK"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4MH-oc-Vzr">
+                                        <rect key="frame" x="0.0" y="133" width="177.66666666666666" height="34.333333333333343"/>
+                                        <color key="tintColor" name="AccentColor"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Оплатить телефон"/>
+                                        <connections>
+                                            <action selector="phoneDeposit" destination="Y6W-OH-hqX" eventType="touchUpInside" id="edO-Fy-bj5"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KFQ-j3-PX1">
+                                        <rect key="frame" x="0.0" y="177.33333333333331" width="177.66666666666666" height="34.333333333333343"/>
+                                        <color key="tintColor" name="AccentColor"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="tinted" title="Выйти"/>
+                                        <connections>
+                                            <action selector="exit" destination="Y6W-OH-hqX" eventType="touchUpInside" id="cu3-GM-XBm"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="8gT-Pr-5tP" firstAttribute="centerX" secondItem="5EZ-qb-Rvc" secondAttribute="centerX" id="Jcc-hL-pQT"/>
+                            <constraint firstItem="8gT-Pr-5tP" firstAttribute="centerY" secondItem="5EZ-qb-Rvc" secondAttribute="centerY" id="gV3-Db-5eB"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="X5t-XM-6nE"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <segue destination="rpu-qL-LJc" kind="show" id="tpt-pq-nRs"/>
+                        <segue destination="1xc-YD-Erg" kind="show" id="i6f-rM-Q4b"/>
+                        <segue destination="LEO-iM-xcp" kind="show" id="t9h-s4-Hw9"/>
+                        <segue destination="hlb-XA-Sdl" kind="show" id="26h-Xi-Jwo"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1289" y="-237"/>
+        </scene>
+        <!--Balance And History Screen View Controller-->
+        <scene sceneID="vSG-5L-DBj">
+            <objects>
+                <viewController storyboardIdentifier="BalanceAndHistoryScreenViewController" id="rpu-qL-LJc" customClass="BalanceAndHistoryScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="icA-xf-o0V">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="UmP-g0-Nx5">
+                                <rect key="frame" x="20" y="189.66666666666666" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="rpu-qL-LJc" eventType="touchUpInside" id="flK-HW-2r2"/>
+                                </connections>
+                            </button>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" allowsSelection="NO" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="28" estimatedSectionFooterHeight="-1" contentViewInsetsToSafeArea="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NYW-F2-88o">
+                                <rect key="frame" x="79" y="0.0" width="251" height="248"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="BalanceTableViewCell" id="3ek-4r-AmO" customClass="BalanceAndHistoryScreenBalanceTableViewCell" customModule="ATM" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="251" height="66"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="3ek-4r-AmO" id="UpS-0S-EGg">
+                                            <rect key="frame" x="0.0" y="0.0" width="251" height="66"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="10511 ₽" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aea-iX-60l">
+                                                    <rect key="frame" x="0.0" y="30" width="251" height="21"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="21" id="5Mu-Lc-fel"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="trailing" secondItem="aea-iX-60l" secondAttribute="trailing" id="4KW-cQ-aYo"/>
+                                                <constraint firstAttribute="bottom" secondItem="aea-iX-60l" secondAttribute="bottom" constant="15" id="DOy-Kp-OUk"/>
+                                                <constraint firstItem="aea-iX-60l" firstAttribute="leading" secondItem="UpS-0S-EGg" secondAttribute="leading" id="Od9-7u-JtF"/>
+                                                <constraint firstItem="aea-iX-60l" firstAttribute="top" secondItem="UpS-0S-EGg" secondAttribute="top" constant="30" id="obF-Mv-GJE"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="amountLabel" destination="aea-iX-60l" id="48s-I3-RNh"/>
+                                        </connections>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="TransactionTableViewCell" id="Jkm-Cz-uV6" customClass="BalanceAndHistoryScreenTransactionTableViewCell" customModule="ATM" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="116" width="251" height="58"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Jkm-Cz-uV6" id="1Id-wn-qTN">
+                                            <rect key="frame" x="0.0" y="0.0" width="251" height="58"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="+1000" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S6X-Jj-OVO">
+                                                    <rect key="frame" x="0.0" y="10" width="90" height="21"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="90" id="4SF-4c-eHo"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <color key="textColor" red="0.0" green="0.56031829119999998" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Пополнение счёта наличными" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lRw-6U-QvD">
+                                                    <rect key="frame" x="90" y="12" width="161" height="36"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="trailing" secondItem="lRw-6U-QvD" secondAttribute="trailing" id="4qd-l2-evp"/>
+                                                <constraint firstAttribute="bottom" secondItem="lRw-6U-QvD" secondAttribute="bottom" constant="10" id="E2c-rs-HNT"/>
+                                                <constraint firstItem="S6X-Jj-OVO" firstAttribute="leading" secondItem="1Id-wn-qTN" secondAttribute="leading" id="Vld-JL-PRU"/>
+                                                <constraint firstItem="lRw-6U-QvD" firstAttribute="firstBaseline" secondItem="S6X-Jj-OVO" secondAttribute="firstBaseline" id="dN6-1r-w8Q"/>
+                                                <constraint firstItem="S6X-Jj-OVO" firstAttribute="top" secondItem="1Id-wn-qTN" secondAttribute="top" constant="10" id="ihT-Ob-Lll"/>
+                                                <constraint firstItem="lRw-6U-QvD" firstAttribute="leading" secondItem="S6X-Jj-OVO" secondAttribute="trailing" id="kro-0C-Nve"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="amountLabel" destination="S6X-Jj-OVO" id="iX5-da-nax"/>
+                                            <outlet property="descriptionLabel" destination="lRw-6U-QvD" id="Hc7-mI-Ffg"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="weX-XE-neH"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="NYW-F2-88o" firstAttribute="trailing" secondItem="weX-XE-neH" secondAttribute="trailing" id="5Eh-Lg-67n"/>
+                            <constraint firstAttribute="bottom" secondItem="NYW-F2-88o" secondAttribute="bottom" id="GCO-D4-suE"/>
+                            <constraint firstItem="UmP-g0-Nx5" firstAttribute="leading" secondItem="weX-XE-neH" secondAttribute="leading" constant="20" id="UKj-Nn-GFt"/>
+                            <constraint firstItem="NYW-F2-88o" firstAttribute="leading" secondItem="UmP-g0-Nx5" secondAttribute="trailing" constant="20" id="WZP-qb-QEb"/>
+                            <constraint firstItem="NYW-F2-88o" firstAttribute="top" secondItem="icA-xf-o0V" secondAttribute="top" id="mXW-xZ-yva"/>
+                            <constraint firstAttribute="bottom" secondItem="UmP-g0-Nx5" secondAttribute="bottom" constant="24" id="rCo-9K-unG"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Nfi-PI-L8Q"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="tableView" destination="NYW-F2-88o" id="xXL-nA-eXB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uvl-zv-O2b" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1967.9389312977098" y="-804.22535211267609"/>
+        </scene>
+        <!--Withdrawal Enter Amount Screen View Controller-->
+        <scene sceneID="VaP-hd-gcz">
+            <objects>
+                <viewController storyboardIdentifier="WithdrawalEnterAmountScreenViewController" id="1xc-YD-Erg" customClass="WithdrawalEnterAmountScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="nRd-3c-3dh">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="Vmf-yv-myY">
+                                <rect key="frame" x="98.666666666666686" y="24.666666666666671" width="133" height="198.66666666666663"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1500 ₽" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7se-Kf-2Kv">
+                                        <rect key="frame" x="32.333333333333329" y="0.0" width="68" height="26.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="P5c-7q-uG3">
+                                        <rect key="frame" x="0.0" y="46.333333333333329" width="133" height="152.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="cV1-Az-a7c">
+                                                <rect key="frame" x="0.0" y="0.0" width="133" height="34.333333333333336"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="M9d-p5-7qM">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="1"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="DSB-tB-oOW"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5eD-x7-vrI">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="2"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="8lU-ht-b0L"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fy2-7m-kph">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="3"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="S8j-qX-dBd"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="OTZ-Ha-GLX">
+                                                <rect key="frame" x="0.0" y="39.333333333333329" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ujk-Hs-smD">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="4"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="z1N-Ny-bub"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="a4q-sN-ER1">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="5"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="kaf-Xv-XSe"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cIC-yU-B5s">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="6"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="3I8-N4-2i0"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="m8F-qd-ybz">
+                                                <rect key="frame" x="0.0" y="78.666666666666657" width="133" height="34.333333333333343"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="o6o-Tb-wZi">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="7"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="LaZ-JU-qv4"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5SU-0A-gbq">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="8"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="ZFU-B2-WzF"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gNH-hz-SD0">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="9"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="Ips-7R-Qkb"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="9DI-7Q-dRK">
+                                                <rect key="frame" x="0.0" y="117.99999999999999" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Ve-oT-5dg">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8wF-sB-uXf">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="0"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="1xc-YD-Erg" eventType="touchUpInside" id="gix-k2-Wd2"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vwe-VI-hQM">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="⌫"/>
+                                                        <connections>
+                                                            <action selector="deleteDigit" destination="1xc-YD-Erg" eventType="touchUpInside" id="aGf-fM-8x4"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mXI-ou-qNC">
+                                <rect key="frame" x="271" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="→"/>
+                                <connections>
+                                    <action selector="next" destination="1xc-YD-Erg" eventType="touchUpInside" id="wKl-lR-dHl"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kOW-Cd-Ijk">
+                                <rect key="frame" x="20" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="1xc-YD-Erg" eventType="touchUpInside" id="Q8I-h8-CSQ"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="WbT-1F-Rko"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Vmf-yv-myY" firstAttribute="centerX" secondItem="nRd-3c-3dh" secondAttribute="centerX" id="g4Y-94-GVr"/>
+                            <constraint firstItem="Vmf-yv-myY" firstAttribute="centerY" secondItem="nRd-3c-3dh" secondAttribute="centerY" id="lWL-tU-ddI"/>
+                            <constraint firstItem="mXI-ou-qNC" firstAttribute="centerY" secondItem="8wF-sB-uXf" secondAttribute="centerY" id="pk7-Fg-QyK"/>
+                            <constraint firstItem="8wF-sB-uXf" firstAttribute="centerY" secondItem="kOW-Cd-Ijk" secondAttribute="centerY" id="qAB-Et-4A8"/>
+                            <constraint firstItem="WbT-1F-Rko" firstAttribute="trailing" secondItem="mXI-ou-qNC" secondAttribute="trailing" constant="20" id="rfN-td-rjh"/>
+                            <constraint firstItem="kOW-Cd-Ijk" firstAttribute="leading" secondItem="WbT-1F-Rko" secondAttribute="leading" constant="20" id="wrw-LG-t8T"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="3Zv-U9-8ah"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="amountLabel" destination="7se-Kf-2Kv" id="i4W-Ih-llE"/>
+                        <outlet property="deleteButton" destination="vwe-VI-hQM" id="26d-jf-Dg8"/>
+                        <outlet property="nextButton" destination="mXI-ou-qNC" id="h1U-Sh-kKm"/>
+                        <outlet property="zeroButton" destination="8wF-sB-uXf" id="WaZ-O6-csI"/>
+                        <segue destination="SdT-ub-DIR" kind="show" id="jxl-pI-ObN"/>
+                        <segue destination="nKr-OB-Ysi" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="d6n-nK-YuO"/>
+                        <segue destination="RLS-8Y-W1m" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="XzO-B3-nyz"/>
+                        <segue destination="ZXK-wc-X4b" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="HxD-gD-yG3"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vnr-m3-cv8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1968" y="-526"/>
+        </scene>
+        <!--Must BeA Multiple Of Hundred Screen View Controller-->
+        <scene sceneID="70B-gM-eiF">
+            <objects>
+                <viewController storyboardIdentifier="MustBeAMultipleOfHundredScreenViewController" id="nKr-OB-Ysi" customClass="MustBeAMultipleOfHundredScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8vs-Fh-z2A">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mTX-Dv-Vzf">
+                                <rect key="frame" x="119" y="189" width="92" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Понятно"/>
+                                <connections>
+                                    <action selector="okay" destination="nKr-OB-Ysi" eventType="touchUpInside" id="SOD-8Y-mti"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4eM-fj-znj">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Сумма должна быть кратна 100 ₽" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HZT-W7-Jo7">
+                                <rect key="frame" x="20" y="84.333333333333329" width="290" height="20.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="TBG-Ge-YsP"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="HZT-W7-Jo7" firstAttribute="leading" secondItem="8vs-Fh-z2A" secondAttribute="leading" constant="20" id="6ya-rW-FT8"/>
+                            <constraint firstItem="HZT-W7-Jo7" firstAttribute="centerY" secondItem="4eM-fj-znj" secondAttribute="centerY" id="93m-Cl-LqG"/>
+                            <constraint firstItem="mTX-Dv-Vzf" firstAttribute="top" secondItem="4eM-fj-znj" secondAttribute="bottom" id="K8S-UP-deD"/>
+                            <constraint firstItem="HZT-W7-Jo7" firstAttribute="centerX" secondItem="8vs-Fh-z2A" secondAttribute="centerX" id="S8v-c6-6Pt"/>
+                            <constraint firstItem="4eM-fj-znj" firstAttribute="trailing" secondItem="TBG-Ge-YsP" secondAttribute="trailing" id="SMe-Tp-YG8"/>
+                            <constraint firstAttribute="bottom" secondItem="mTX-Dv-Vzf" secondAttribute="bottom" constant="24" id="bCu-6o-eSI"/>
+                            <constraint firstItem="4eM-fj-znj" firstAttribute="top" secondItem="8vs-Fh-z2A" secondAttribute="top" id="sL5-cy-WDe"/>
+                            <constraint firstItem="mTX-Dv-Vzf" firstAttribute="centerX" secondItem="8vs-Fh-z2A" secondAttribute="centerX" id="vNM-dp-3tl"/>
+                            <constraint firstItem="4eM-fj-znj" firstAttribute="leading" secondItem="TBG-Ge-YsP" secondAttribute="leading" id="xPI-wc-WdP"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="XdH-M9-Snr"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CVR-XA-Cdx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2605" y="-218"/>
+        </scene>
+        <!--Insufficient Funds Screen View Controller-->
+        <scene sceneID="MHf-jw-uxn">
+            <objects>
+                <viewController storyboardIdentifier="InsufficientFundsScreenViewController" id="RLS-8Y-W1m" customClass="InsufficientFundsScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="aLq-Pl-uBK">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nfs-xb-Kid">
+                                <rect key="frame" x="119" y="189" width="92" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Понятно"/>
+                                <connections>
+                                    <action selector="okay" destination="RLS-8Y-W1m" eventType="touchUpInside" id="7M3-5J-dsM"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FkB-1B-whz">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ccE-UR-q99">
+                                <rect key="frame" x="20" y="64" width="290" height="61"/>
+                                <string key="text">Недостаточно средств на счёте
+
+Ваш баланс: 11872 ₽</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vD2-Dy-RB9"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="Nfs-xb-Kid" secondAttribute="bottom" constant="24" id="KxJ-jA-Lrb"/>
+                            <constraint firstItem="FkB-1B-whz" firstAttribute="top" secondItem="aLq-Pl-uBK" secondAttribute="top" id="ayW-WF-qvZ"/>
+                            <constraint firstItem="ccE-UR-q99" firstAttribute="centerX" secondItem="aLq-Pl-uBK" secondAttribute="centerX" id="c3C-Gv-cfs"/>
+                            <constraint firstItem="ccE-UR-q99" firstAttribute="leading" secondItem="aLq-Pl-uBK" secondAttribute="leading" constant="20" id="kj9-5M-VhQ"/>
+                            <constraint firstItem="Nfs-xb-Kid" firstAttribute="top" secondItem="FkB-1B-whz" secondAttribute="bottom" id="mQS-xx-R8u"/>
+                            <constraint firstItem="Nfs-xb-Kid" firstAttribute="centerX" secondItem="aLq-Pl-uBK" secondAttribute="centerX" id="qpr-kT-HR3"/>
+                            <constraint firstItem="FkB-1B-whz" firstAttribute="leading" secondItem="vD2-Dy-RB9" secondAttribute="leading" id="vb2-al-8le"/>
+                            <constraint firstItem="ccE-UR-q99" firstAttribute="centerY" secondItem="FkB-1B-whz" secondAttribute="centerY" id="wN5-Go-q1C"/>
+                            <constraint firstItem="FkB-1B-whz" firstAttribute="trailing" secondItem="vD2-Dy-RB9" secondAttribute="trailing" id="xGY-3v-iVL"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Duf-NR-vWt"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="balanceLabel" destination="ccE-UR-q99" id="pcd-kj-VLK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="f2y-Lm-JlV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3240" y="-218"/>
+        </scene>
+        <!--Out Of Cash Screen View Controller-->
+        <scene sceneID="5eq-ee-nBN">
+            <objects>
+                <viewController storyboardIdentifier="OutOfCashScreenViewController" id="ZXK-wc-X4b" customClass="OutOfCashScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7dX-J3-7Rv">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QFs-Pu-3zG">
+                                <rect key="frame" x="119" y="189" width="92" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Понятно"/>
+                                <connections>
+                                    <action selector="okay" destination="ZXK-wc-X4b" eventType="touchUpInside" id="FId-Kc-bin"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zWY-Se-rjf">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="В банкомате недостаточно наличных" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zXP-5f-gyq">
+                                <rect key="frame" x="20" y="74.333333333333329" width="290" height="40.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FBQ-Kc-W9J"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="zXP-5f-gyq" firstAttribute="centerY" secondItem="zWY-Se-rjf" secondAttribute="centerY" id="0UQ-Ii-6la"/>
+                            <constraint firstItem="zXP-5f-gyq" firstAttribute="leading" secondItem="7dX-J3-7Rv" secondAttribute="leading" constant="20" id="8NL-lI-P4Y"/>
+                            <constraint firstItem="zXP-5f-gyq" firstAttribute="centerX" secondItem="7dX-J3-7Rv" secondAttribute="centerX" id="Nv0-el-b44"/>
+                            <constraint firstItem="zWY-Se-rjf" firstAttribute="leading" secondItem="FBQ-Kc-W9J" secondAttribute="leading" id="UUl-CO-1t1"/>
+                            <constraint firstItem="QFs-Pu-3zG" firstAttribute="centerX" secondItem="7dX-J3-7Rv" secondAttribute="centerX" id="dcn-Mu-Yf1"/>
+                            <constraint firstItem="zWY-Se-rjf" firstAttribute="top" secondItem="7dX-J3-7Rv" secondAttribute="top" id="icd-cH-0bm"/>
+                            <constraint firstItem="QFs-Pu-3zG" firstAttribute="top" secondItem="zWY-Se-rjf" secondAttribute="bottom" id="x8b-hw-D3W"/>
+                            <constraint firstAttribute="bottom" secondItem="QFs-Pu-3zG" secondAttribute="bottom" constant="24" id="yM1-Z0-UhK"/>
+                            <constraint firstItem="zWY-Se-rjf" firstAttribute="trailing" secondItem="FBQ-Kc-W9J" secondAttribute="trailing" id="ym4-PV-MWr"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="IFd-24-vqM"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="wbf-i4-BOW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3879" y="-218"/>
+        </scene>
+        <!--Withdrawal Confirm Screen View Controller-->
+        <scene sceneID="lPd-lT-aoZ">
+            <objects>
+                <viewController storyboardIdentifier="WithdrawalConfirmScreenViewController" id="SdT-ub-DIR" customClass="WithdrawalConfirmScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HoD-iZ-Ye6">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="32f-q4-jLE">
+                                <rect key="frame" x="101" y="189" width="128" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Снять 1500 ₽"/>
+                                <connections>
+                                    <action selector="okay" destination="SdT-ub-DIR" eventType="touchUpInside" id="xlv-qW-C3J"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PwL-Om-GbN">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Вы хотите снять со счёта 1500 ₽?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J9Z-Yg-UOJ">
+                                <rect key="frame" x="20" y="84.333333333333329" width="290" height="20.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eMk-UD-BJo">
+                                <rect key="frame" x="20" y="189.66666666666666" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="SdT-ub-DIR" eventType="touchUpInside" id="biE-d9-Bqa"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="3yI-Ed-PFR"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="32f-q4-jLE" firstAttribute="centerX" secondItem="HoD-iZ-Ye6" secondAttribute="centerX" id="Dps-O5-I2t"/>
+                            <constraint firstAttribute="bottom" secondItem="32f-q4-jLE" secondAttribute="bottom" constant="24" id="Lhj-Po-Bmk"/>
+                            <constraint firstItem="32f-q4-jLE" firstAttribute="top" secondItem="PwL-Om-GbN" secondAttribute="bottom" id="Pkl-Kh-JxY"/>
+                            <constraint firstItem="J9Z-Yg-UOJ" firstAttribute="leading" secondItem="HoD-iZ-Ye6" secondAttribute="leading" constant="20" id="Z6G-bW-1PC"/>
+                            <constraint firstItem="PwL-Om-GbN" firstAttribute="trailing" secondItem="3yI-Ed-PFR" secondAttribute="trailing" id="enU-nO-PHN"/>
+                            <constraint firstItem="PwL-Om-GbN" firstAttribute="top" secondItem="HoD-iZ-Ye6" secondAttribute="top" id="kUH-Rn-DTA"/>
+                            <constraint firstItem="J9Z-Yg-UOJ" firstAttribute="centerY" secondItem="PwL-Om-GbN" secondAttribute="centerY" id="lNO-5z-eRI"/>
+                            <constraint firstItem="eMk-UD-BJo" firstAttribute="leading" secondItem="3yI-Ed-PFR" secondAttribute="leading" constant="20" id="mMw-70-KMb"/>
+                            <constraint firstItem="PwL-Om-GbN" firstAttribute="leading" secondItem="3yI-Ed-PFR" secondAttribute="leading" id="s2b-Y0-glz"/>
+                            <constraint firstItem="J9Z-Yg-UOJ" firstAttribute="centerX" secondItem="HoD-iZ-Ye6" secondAttribute="centerX" id="vpC-0r-3KG"/>
+                            <constraint firstAttribute="bottom" secondItem="eMk-UD-BJo" secondAttribute="bottom" constant="24" id="zmN-7V-6vE"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="m6K-Gd-mrw"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="confirmButton" destination="32f-q4-jLE" id="0BG-pd-iSv"/>
+                        <outlet property="confirmationLabel" destination="J9Z-Yg-UOJ" id="G2w-ol-d8K"/>
+                        <segue destination="rDy-PE-FN2" kind="showDetail" id="EO9-eK-TDI"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tYj-1Y-1fq" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2605" y="-525"/>
+        </scene>
+        <!--Withdrawal Take Cash Screen View Controller-->
+        <scene sceneID="ZDn-2e-Fmg">
+            <objects>
+                <viewController storyboardIdentifier="WithdrawalTakeCashScreenViewController" id="rDy-PE-FN2" customClass="WithdrawalTakeCashScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VNZ-V7-QaA">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="w2G-9m-TUh">
+                                <rect key="frame" x="126" y="189" width="78" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Готово"/>
+                                <connections>
+                                    <action selector="okay" destination="rDy-PE-FN2" eventType="touchUpInside" id="B7f-3Z-XNA"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pAL-bn-AnN">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Заберите наличные из купюроприёмника" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MVo-zP-Ucl">
+                                <rect key="frame" x="20" y="74.333333333333329" width="290" height="40.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="0Bg-Vg-Iku"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="MVo-zP-Ucl" firstAttribute="leading" secondItem="VNZ-V7-QaA" secondAttribute="leading" constant="20" id="HXS-9n-MK5"/>
+                            <constraint firstItem="pAL-bn-AnN" firstAttribute="trailing" secondItem="0Bg-Vg-Iku" secondAttribute="trailing" id="Tbc-jU-tz5"/>
+                            <constraint firstItem="w2G-9m-TUh" firstAttribute="top" secondItem="pAL-bn-AnN" secondAttribute="bottom" id="Yx8-5j-gZD"/>
+                            <constraint firstItem="pAL-bn-AnN" firstAttribute="top" secondItem="VNZ-V7-QaA" secondAttribute="top" id="eUF-fv-9OZ"/>
+                            <constraint firstAttribute="bottom" secondItem="w2G-9m-TUh" secondAttribute="bottom" constant="24" id="etS-wd-wRR"/>
+                            <constraint firstItem="MVo-zP-Ucl" firstAttribute="centerX" secondItem="VNZ-V7-QaA" secondAttribute="centerX" id="mFL-Ge-V6R"/>
+                            <constraint firstItem="w2G-9m-TUh" firstAttribute="centerX" secondItem="VNZ-V7-QaA" secondAttribute="centerX" id="oh1-jK-mfh"/>
+                            <constraint firstItem="MVo-zP-Ucl" firstAttribute="centerY" secondItem="pAL-bn-AnN" secondAttribute="centerY" id="uau-GB-O7t"/>
+                            <constraint firstItem="pAL-bn-AnN" firstAttribute="leading" secondItem="0Bg-Vg-Iku" secondAttribute="leading" id="vtc-m5-eHY"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="wa0-Cf-y9J"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="okayButton" destination="w2G-9m-TUh" id="XAQ-AB-Yia"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="N5r-iV-d1c" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3243" y="-525"/>
+        </scene>
+        <!--Phone Deposit Enter Number Screen View Controller-->
+        <scene sceneID="QqX-Ct-QAG">
+            <objects>
+                <viewController storyboardIdentifier="PhoneDepositEnterNumberScreenViewController" id="LEO-iM-xcp" customClass="PhoneDepositEnterNumberScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="can-YK-fin">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="oqF-wa-TAF">
+                                <rect key="frame" x="74" y="24.666666666666671" width="182" height="198.66666666666663"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="+7 903 123-45-67" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="D9m-8X-ujX">
+                                        <rect key="frame" x="0.0" y="0.0" width="182" height="26.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="EqD-kB-U45">
+                                        <rect key="frame" x="24.666666666666671" y="46.333333333333329" width="133" height="152.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="5I4-Qh-L9M">
+                                                <rect key="frame" x="0.0" y="0.0" width="133" height="34.333333333333336"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f7w-Bg-qkx">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="1"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="yiD-gx-aFj"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="m9z-3H-Vfv">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="2"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="czV-nD-CVp"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s1z-Tg-qil">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="3"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="NJQ-K9-n7Y"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="pcE-sz-ZgA">
+                                                <rect key="frame" x="0.0" y="39.333333333333329" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IAF-aL-TjG">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="4"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="Lv1-m2-bGv"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ut0-Db-5na">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="5"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="rH2-kb-8hb"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1wl-nB-dfl">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="6"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="YIn-T7-d6B"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="68M-4q-pqs">
+                                                <rect key="frame" x="0.0" y="78.666666666666657" width="133" height="34.333333333333343"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="D8Y-PZ-94d">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="7"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="EWH-lw-T8I"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Jh2-IN-lnj">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="8"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="CVM-nx-d3W"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AcN-QB-IQ4">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="9"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="YHa-JZ-iRI"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="CqY-hA-30i">
+                                                <rect key="frame" x="0.0" y="117.99999999999999" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QVk-Ix-tRf">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hAm-Qo-yoT">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="0"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="LEO-iM-xcp" eventType="touchUpInside" id="YAy-N1-MpA"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ltz-Nc-jwY">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="⌫"/>
+                                                        <connections>
+                                                            <action selector="deleteDigit" destination="LEO-iM-xcp" eventType="touchUpInside" id="aDb-sF-0wV"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ixq-No-B39">
+                                <rect key="frame" x="271" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="→"/>
+                                <connections>
+                                    <action selector="next" destination="LEO-iM-xcp" eventType="touchUpInside" id="VE9-Mg-WZn"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Pjv-oU-Mdw">
+                                <rect key="frame" x="20" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="LEO-iM-xcp" eventType="touchUpInside" id="khz-Wa-d5Q"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vaV-dz-xp3"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="oqF-wa-TAF" firstAttribute="centerY" secondItem="can-YK-fin" secondAttribute="centerY" id="7IF-ma-Gdl"/>
+                            <constraint firstItem="hAm-Qo-yoT" firstAttribute="centerY" secondItem="Pjv-oU-Mdw" secondAttribute="centerY" id="Ae4-46-Qak"/>
+                            <constraint firstItem="Pjv-oU-Mdw" firstAttribute="leading" secondItem="vaV-dz-xp3" secondAttribute="leading" constant="20" id="Fnt-pz-RVZ"/>
+                            <constraint firstItem="vaV-dz-xp3" firstAttribute="trailing" secondItem="Ixq-No-B39" secondAttribute="trailing" constant="20" id="UmT-2l-6a3"/>
+                            <constraint firstItem="Ixq-No-B39" firstAttribute="centerY" secondItem="hAm-Qo-yoT" secondAttribute="centerY" id="ZXX-4Z-efU"/>
+                            <constraint firstItem="oqF-wa-TAF" firstAttribute="centerX" secondItem="can-YK-fin" secondAttribute="centerX" id="qva-6L-KlN"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="YCe-bT-fe4"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="deleteButton" destination="Ltz-Nc-jwY" id="d8L-S7-WYQ"/>
+                        <outlet property="nextButton" destination="Ixq-No-B39" id="ZGT-m5-WZH"/>
+                        <outlet property="numberLabel" destination="D9m-8X-ujX" id="iPT-Th-Kwa"/>
+                        <outletCollection property="digitButtons" destination="f7w-Bg-qkx" collectionClass="NSMutableArray" id="pDw-vq-bzK"/>
+                        <outletCollection property="digitButtons" destination="m9z-3H-Vfv" collectionClass="NSMutableArray" id="dpj-5N-AMV"/>
+                        <outletCollection property="digitButtons" destination="s1z-Tg-qil" collectionClass="NSMutableArray" id="pRZ-7N-L92"/>
+                        <outletCollection property="digitButtons" destination="IAF-aL-TjG" collectionClass="NSMutableArray" id="Pf4-TO-9Ie"/>
+                        <outletCollection property="digitButtons" destination="ut0-Db-5na" collectionClass="NSMutableArray" id="v2W-PL-BQC"/>
+                        <outletCollection property="digitButtons" destination="1wl-nB-dfl" collectionClass="NSMutableArray" id="ori-Tx-qzA"/>
+                        <outletCollection property="digitButtons" destination="D8Y-PZ-94d" collectionClass="NSMutableArray" id="d0b-q3-jBM"/>
+                        <outletCollection property="digitButtons" destination="Jh2-IN-lnj" collectionClass="NSMutableArray" id="pYF-X3-FbK"/>
+                        <outletCollection property="digitButtons" destination="AcN-QB-IQ4" collectionClass="NSMutableArray" id="GfG-ec-UUy"/>
+                        <outletCollection property="digitButtons" destination="hAm-Qo-yoT" collectionClass="NSMutableArray" id="Zhc-eH-Gnb"/>
+                        <segue destination="T9v-SI-Xop" kind="show" id="iKi-o7-uKU"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YX7-3v-P7J" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1968" y="73"/>
+        </scene>
+        <!--Phone Deposit Enter Amount Screen View Controller-->
+        <scene sceneID="CI6-vf-bf3">
+            <objects>
+                <viewController storyboardIdentifier="PhoneDepositEnterAmountScreenViewController" id="T9v-SI-Xop" customClass="PhoneDepositEnterAmountScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="GqX-or-Mti">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="MCs-57-cRl">
+                                <rect key="frame" x="98.666666666666686" y="24.666666666666671" width="133" height="198.66666666666663"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="700 ₽" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1oJ-8k-0D4">
+                                        <rect key="frame" x="37.999999999999986" y="0.0" width="57" height="26.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="5Fs-ZN-IkJ">
+                                        <rect key="frame" x="0.0" y="46.333333333333329" width="133" height="152.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="AUd-kq-r3y">
+                                                <rect key="frame" x="0.0" y="0.0" width="133" height="34.333333333333336"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="NL5-gN-hI4">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="1"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="8gg-O1-b1v"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lFs-1T-4wb">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="2"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="FuZ-RF-gym"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FSn-pt-Wv9">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="3"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="lO3-3P-XU7"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="D2O-hB-uVm">
+                                                <rect key="frame" x="0.0" y="39.333333333333329" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Cxl-dv-VMd">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="4"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="HmP-VJ-dQJ"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="F9g-OC-tIF">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="5"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="Gef-nb-aOP"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ee0-5r-qpf">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="6"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="2rc-4w-hm4"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="pSA-ys-BRN">
+                                                <rect key="frame" x="0.0" y="78.666666666666657" width="133" height="34.333333333333343"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ew0-ez-Vbq">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="7"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="f4K-yF-Mw2"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ulE-rT-zQQ">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="8"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="Va7-Os-Rim"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pXn-OB-CPX">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="9"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="Z0Q-5X-a9E"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="F0i-9m-4N4">
+                                                <rect key="frame" x="0.0" y="117.99999999999999" width="133" height="34.333333333333329"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nxa-vK-1wk">
+                                                        <rect key="frame" x="0.0" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="o1w-BY-lVV">
+                                                        <rect key="frame" x="45.999999999999986" y="0.0" width="41" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="0"/>
+                                                        <connections>
+                                                            <action selector="enterDigit:" destination="T9v-SI-Xop" eventType="touchUpInside" id="0fe-tY-pFd"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kWL-1b-EX4">
+                                                        <rect key="frame" x="91.999999999999986" y="0.0" width="41.000000000000014" height="34.333333333333336"/>
+                                                        <color key="tintColor" name="AccentColor"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="⌫"/>
+                                                        <connections>
+                                                            <action selector="deleteDigit" destination="T9v-SI-Xop" eventType="touchUpInside" id="QUK-Lz-bk3"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hoP-6r-dhf">
+                                <rect key="frame" x="271" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="→"/>
+                                <connections>
+                                    <action selector="next" destination="T9v-SI-Xop" eventType="touchUpInside" id="jCo-6Q-8dP"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="95b-aU-shN">
+                                <rect key="frame" x="20" y="189" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="T9v-SI-Xop" eventType="touchUpInside" id="EL4-WE-1kZ"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dTg-9X-Ass"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="dTg-9X-Ass" firstAttribute="trailing" secondItem="hoP-6r-dhf" secondAttribute="trailing" constant="20" id="4P8-cc-H8w"/>
+                            <constraint firstItem="MCs-57-cRl" firstAttribute="centerX" secondItem="GqX-or-Mti" secondAttribute="centerX" id="4kM-zF-n9h"/>
+                            <constraint firstItem="95b-aU-shN" firstAttribute="leading" secondItem="dTg-9X-Ass" secondAttribute="leading" constant="20" id="83C-Tg-Zav"/>
+                            <constraint firstItem="hoP-6r-dhf" firstAttribute="centerY" secondItem="o1w-BY-lVV" secondAttribute="centerY" id="Lvb-Zs-TFQ"/>
+                            <constraint firstItem="o1w-BY-lVV" firstAttribute="centerY" secondItem="95b-aU-shN" secondAttribute="centerY" id="lNP-JS-NxT"/>
+                            <constraint firstItem="MCs-57-cRl" firstAttribute="centerY" secondItem="GqX-or-Mti" secondAttribute="centerY" id="x3Q-JR-3Fw"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="MqI-v8-vGc"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="amountLabel" destination="1oJ-8k-0D4" id="LBQ-pe-6ew"/>
+                        <outlet property="deleteButton" destination="kWL-1b-EX4" id="tqt-c2-uYy"/>
+                        <outlet property="nextButton" destination="hoP-6r-dhf" id="z3d-li-TMz"/>
+                        <outlet property="zeroButton" destination="o1w-BY-lVV" id="5qP-Yf-mFO"/>
+                        <segue destination="mP3-51-hom" kind="show" id="ARy-Et-dD1"/>
+                        <segue destination="RLS-8Y-W1m" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="JGi-46-fPi"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Fuj-GU-D0g" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2605" y="72"/>
+        </scene>
+        <!--Phone Deposit Confirm Screen View Controller-->
+        <scene sceneID="ikn-0S-cax">
+            <objects>
+                <viewController storyboardIdentifier="PhoneDepositConfirmScreenViewController" id="mP3-51-hom" customClass="PhoneDepositConfirmScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="i2D-k1-8EO">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6mE-Ei-ort">
+                                <rect key="frame" x="73.666666666666686" y="189" width="183" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Пополнить на 700 ₽"/>
+                                <connections>
+                                    <action selector="okay" destination="mP3-51-hom" eventType="touchUpInside" id="Wnb-js-f5f"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OTt-hY-YWq">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Вы хотите пополнить баланс телефонного номера +7 903 123-45-67 на 700 ₽?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QaX-mj-4jX">
+                                <rect key="frame" x="20" y="64" width="290" height="61"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="buV-0V-cgc">
+                                <rect key="frame" x="20" y="189.66666666666666" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="mP3-51-hom" eventType="touchUpInside" id="9UX-Vi-iqT"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gpj-Hx-x5X"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="OTt-hY-YWq" firstAttribute="leading" secondItem="gpj-Hx-x5X" secondAttribute="leading" id="514-eh-hap"/>
+                            <constraint firstItem="QaX-mj-4jX" firstAttribute="leading" secondItem="i2D-k1-8EO" secondAttribute="leading" constant="20" id="A5H-vv-rxO"/>
+                            <constraint firstAttribute="bottom" secondItem="buV-0V-cgc" secondAttribute="bottom" constant="24" id="Dpw-8k-B7Q"/>
+                            <constraint firstItem="6mE-Ei-ort" firstAttribute="top" secondItem="OTt-hY-YWq" secondAttribute="bottom" id="RoC-rh-hTH"/>
+                            <constraint firstItem="6mE-Ei-ort" firstAttribute="centerX" secondItem="i2D-k1-8EO" secondAttribute="centerX" id="W52-wZ-adw"/>
+                            <constraint firstItem="OTt-hY-YWq" firstAttribute="top" secondItem="i2D-k1-8EO" secondAttribute="top" id="XRI-of-UCR"/>
+                            <constraint firstItem="QaX-mj-4jX" firstAttribute="centerX" secondItem="i2D-k1-8EO" secondAttribute="centerX" id="XyH-DE-tDv"/>
+                            <constraint firstItem="QaX-mj-4jX" firstAttribute="centerY" secondItem="OTt-hY-YWq" secondAttribute="centerY" id="cdU-fF-9e7"/>
+                            <constraint firstItem="OTt-hY-YWq" firstAttribute="trailing" secondItem="gpj-Hx-x5X" secondAttribute="trailing" id="dRb-IH-ve5"/>
+                            <constraint firstAttribute="bottom" secondItem="6mE-Ei-ort" secondAttribute="bottom" constant="24" id="rNU-2Q-rLw"/>
+                            <constraint firstItem="buV-0V-cgc" firstAttribute="leading" secondItem="gpj-Hx-x5X" secondAttribute="leading" constant="20" id="s70-Jn-P5d"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Lfd-wm-BVt"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="confirmButton" destination="6mE-Ei-ort" id="mYJ-qI-v4f"/>
+                        <outlet property="confirmationLabel" destination="QaX-mj-4jX" id="AUh-7o-Nyk"/>
+                        <segue destination="axT-IO-6Wp" kind="showDetail" id="gEf-tG-ea6"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7mB-hg-TI2" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3243" y="72"/>
+        </scene>
+        <!--Phone Deposit Success Screen View Controller-->
+        <scene sceneID="RUB-8e-fd1">
+            <objects>
+                <viewController storyboardIdentifier="PhoneDepositSuccessScreenViewController" id="axT-IO-6Wp" customClass="PhoneDepositSuccessScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="RfU-U2-Gtb">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PZ5-Jy-dnX">
+                                <rect key="frame" x="121" y="189" width="88" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Хорошо"/>
+                                <connections>
+                                    <action selector="okay" destination="axT-IO-6Wp" eventType="touchUpInside" id="ejj-uc-WXV"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ttc-EZ-Pt9">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Средства будут зачислены в течение 15 минут" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K5V-OU-4KZ">
+                                <rect key="frame" x="20" y="74.333333333333329" width="290" height="40.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="SFN-YR-nOT"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="K5V-OU-4KZ" firstAttribute="centerX" secondItem="RfU-U2-Gtb" secondAttribute="centerX" id="Ne3-or-nAz"/>
+                            <constraint firstItem="ttc-EZ-Pt9" firstAttribute="leading" secondItem="SFN-YR-nOT" secondAttribute="leading" id="Ng1-Sx-9dr"/>
+                            <constraint firstItem="PZ5-Jy-dnX" firstAttribute="top" secondItem="ttc-EZ-Pt9" secondAttribute="bottom" id="P6Q-wN-8zD"/>
+                            <constraint firstItem="ttc-EZ-Pt9" firstAttribute="trailing" secondItem="SFN-YR-nOT" secondAttribute="trailing" id="XaX-WP-FvQ"/>
+                            <constraint firstAttribute="bottom" secondItem="PZ5-Jy-dnX" secondAttribute="bottom" constant="24" id="ZJc-t9-Xns"/>
+                            <constraint firstItem="K5V-OU-4KZ" firstAttribute="centerY" secondItem="ttc-EZ-Pt9" secondAttribute="centerY" id="dXu-71-N2Z"/>
+                            <constraint firstItem="PZ5-Jy-dnX" firstAttribute="centerX" secondItem="RfU-U2-Gtb" secondAttribute="centerX" id="pwy-4h-qJ2"/>
+                            <constraint firstItem="ttc-EZ-Pt9" firstAttribute="top" secondItem="RfU-U2-Gtb" secondAttribute="top" id="xr6-8e-kHk"/>
+                            <constraint firstItem="K5V-OU-4KZ" firstAttribute="leading" secondItem="RfU-U2-Gtb" secondAttribute="leading" constant="20" id="xv6-7g-BdB"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="tjW-s1-5ff"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="3ib-EZ-pfz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3881" y="72"/>
+        </scene>
+        <!--Deposit Put Cash Screen View Controller-->
+        <scene sceneID="lur-pi-6YF">
+            <objects>
+                <viewController storyboardIdentifier="DepositPutCashScreenViewController" id="hlb-XA-Sdl" customClass="DepositPutCashScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="JpR-St-rEp">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="97e-AE-t1h">
+                                <rect key="frame" x="126" y="189" width="78" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Готово"/>
+                                <connections>
+                                    <action selector="okay" destination="hlb-XA-Sdl" eventType="touchUpInside" id="695-L2-heB"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="o64-Ya-lWc">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Положите наличные в купюроприёмник" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cIj-4Y-swO">
+                                <rect key="frame" x="20" y="74.333333333333329" width="290" height="40.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="F6y-kD-N2B">
+                                <rect key="frame" x="20" y="189.66666666666666" width="39" height="34.333333333333343"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="←"/>
+                                <connections>
+                                    <action selector="back" destination="hlb-XA-Sdl" eventType="touchUpInside" id="RvY-aA-7bl"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="c41-Xw-UmJ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="F6y-kD-N2B" firstAttribute="leading" secondItem="c41-Xw-UmJ" secondAttribute="leading" constant="20" id="4vj-1c-6cI"/>
+                            <constraint firstItem="o64-Ya-lWc" firstAttribute="leading" secondItem="c41-Xw-UmJ" secondAttribute="leading" id="8Ov-Wb-QzB"/>
+                            <constraint firstItem="cIj-4Y-swO" firstAttribute="centerX" secondItem="JpR-St-rEp" secondAttribute="centerX" id="DU7-di-5U5"/>
+                            <constraint firstItem="97e-AE-t1h" firstAttribute="centerX" secondItem="JpR-St-rEp" secondAttribute="centerX" id="Erl-OL-DpV"/>
+                            <constraint firstItem="cIj-4Y-swO" firstAttribute="centerY" secondItem="o64-Ya-lWc" secondAttribute="centerY" id="Rab-3Y-3fA"/>
+                            <constraint firstItem="97e-AE-t1h" firstAttribute="top" secondItem="o64-Ya-lWc" secondAttribute="bottom" id="g4u-H8-Xap"/>
+                            <constraint firstItem="o64-Ya-lWc" firstAttribute="top" secondItem="JpR-St-rEp" secondAttribute="top" id="hKs-5x-1Z8"/>
+                            <constraint firstItem="cIj-4Y-swO" firstAttribute="leading" secondItem="JpR-St-rEp" secondAttribute="leading" constant="20" id="jQs-GA-qUX"/>
+                            <constraint firstAttribute="bottom" secondItem="F6y-kD-N2B" secondAttribute="bottom" constant="24" id="o6J-Xq-fc5"/>
+                            <constraint firstAttribute="bottom" secondItem="97e-AE-t1h" secondAttribute="bottom" constant="24" id="pYw-69-f5s"/>
+                            <constraint firstItem="o64-Ya-lWc" firstAttribute="trailing" secondItem="c41-Xw-UmJ" secondAttribute="trailing" id="wRH-s6-irM"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Zfx-60-KiS"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="backButton" destination="F6y-kD-N2B" id="4yt-Xa-t4Y"/>
+                        <outlet property="okayButton" destination="97e-AE-t1h" id="Bgh-wa-wPG"/>
+                        <segue destination="AIE-m7-1Om" kind="showDetail" id="Q2C-bH-M22"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MtH-gg-2lO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1968" y="356"/>
+        </scene>
+        <!--Deposit Success Screen View Controller-->
+        <scene sceneID="wuJ-x1-L8U">
+            <objects>
+                <viewController storyboardIdentifier="DepositSuccessScreenViewController" id="AIE-m7-1Om" customClass="DepositSuccessScreenViewController" customModule="ATM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Fh1-gg-6Ba">
+                        <rect key="frame" x="0.0" y="0.0" width="330" height="248"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IjQ-bd-4kE">
+                                <rect key="frame" x="121" y="189" width="88" height="35"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Хорошо"/>
+                                <connections>
+                                    <action selector="okay" destination="AIE-m7-1Om" eventType="touchUpInside" id="9JI-2c-SSK"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CCP-Zm-zWU">
+                                <rect key="frame" x="0.0" y="0.0" width="330" height="189"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="На Ваш счёт зачислено 1000 ₽" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mah-bD-xOd">
+                                <rect key="frame" x="20" y="84.333333333333329" width="290" height="20.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="nxD-gC-7kg"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="CCP-Zm-zWU" firstAttribute="leading" secondItem="nxD-gC-7kg" secondAttribute="leading" id="2kd-nR-Eoy"/>
+                            <constraint firstItem="mah-bD-xOd" firstAttribute="centerY" secondItem="CCP-Zm-zWU" secondAttribute="centerY" id="EHl-dX-93U"/>
+                            <constraint firstItem="mah-bD-xOd" firstAttribute="centerX" secondItem="Fh1-gg-6Ba" secondAttribute="centerX" id="Fn4-Uj-ddq"/>
+                            <constraint firstItem="CCP-Zm-zWU" firstAttribute="top" secondItem="Fh1-gg-6Ba" secondAttribute="top" id="SeW-XO-hif"/>
+                            <constraint firstItem="IjQ-bd-4kE" firstAttribute="centerX" secondItem="Fh1-gg-6Ba" secondAttribute="centerX" id="TnZ-j3-Ice"/>
+                            <constraint firstAttribute="bottom" secondItem="IjQ-bd-4kE" secondAttribute="bottom" constant="24" id="Yfh-5X-h1j"/>
+                            <constraint firstItem="CCP-Zm-zWU" firstAttribute="trailing" secondItem="nxD-gC-7kg" secondAttribute="trailing" id="bar-00-BNh"/>
+                            <constraint firstItem="IjQ-bd-4kE" firstAttribute="top" secondItem="CCP-Zm-zWU" secondAttribute="bottom" id="zNg-LG-HL5"/>
+                            <constraint firstItem="mah-bD-xOd" firstAttribute="leading" secondItem="Fh1-gg-6Ba" secondAttribute="leading" constant="20" id="zjp-KP-FGw"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="m4V-Ts-Y5I"/>
+                    <size key="freeformSize" width="330" height="248"/>
+                    <connections>
+                        <outlet property="successLabel" destination="mah-bD-xOd" id="gev-VT-R3d"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="DHu-yc-ZUl" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2605" y="356"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="XzO-B3-nyz"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.85000002384185791" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
